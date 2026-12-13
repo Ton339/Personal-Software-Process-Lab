@@ -1,0 +1,43 @@
+Display#1
+===== THEAW THAI STORE =====
+1. Show Company
+2. Exit
+============================
+Select (1-2) : 
+
+Display#2 Select 1.Show Provinces
+===== COMPANIES =====
+#   Company Name              	Address                          			Email                       		Phone           	Website
+1   Siam Adventure Co., Ltd.  	123 Ramintha 4 St, Bangkok        		info@siamadventure.com      	023-112-1234   	www.siamadventure.com
+2   Golden Horizon Travel     	45 Nimman Rd, Chiang Mai          		contact@goldenhorizon.com   	053-221-3344   	www.goldenhorizon.com
+3   Paradise Journey Co., Ltd.	88 Beachfront Rd, Phuket          		info@paradisejourney.com   	076-555-6677   	www.paradisejourney.com
+4   Island Explorer Travel    	12 Ao Nang St, Krabi              		hello@islandexplorer.com    	075-876-5432   	www.islandexplorer.com
+...
+10  Eco Discovery Tours       	21 Khao Yai Rd, Nakhon Ratchasima	info@ecodiscovery.com       	044-567-1122   	www.ecodiscovery.com
+=====================
+
+Select (1-10) or Q to Exit : 
+[กด Q แล้วต้องย้อนกลับไป Display#1]
+
+Display#3.1 Select 1.
+========  Siam Adventure Co., Ltd. =========
+#   Name            	Price/Day(฿)   	Facilities                 		Rating
+1   Grand Heritage  	500.00      		Wifi, Pool, Breakfast      	4.5
+2   Historic Inn    	470.00      		Wifi, Balcony, Breakfast   	4.3
+3   Boutique Inn    	480.00      		Wifi, Pool, Parking       		4.4
+4   Elegant Stay    	460.00      		Wifi, Balcony, Garden      	4.2
+====================================
+Enter T to Change Currency or  Q to Return :
+[กด Q แล้วต้องย้อนกลับไป Display#2]
+
+[เมื่อใส่ T ต้องเปลี่ยนค่าเงินจากบาทเป็นดอลล่าในอัตรา $1 : ฿33 ]
+Display#3.2 Enter T
+========  Siam Adventure Co., Ltd. =========
+#   Name            	Price/Day($)   	Facilities                 		Rating
+1   Grand Heritage  	15.15          		Wifi, Pool, Breakfast      	4.5
+2   Historic Inn    	14.24          		Wifi, Balcony, Breakfast   	4.3
+3   Boutique Inn    	14.55          		Wifi, Pool, Parking       		4.4
+4   Elegant Stay    	13.94          		Wifi, Balcony, Garden      	4.2
+====================================
+Enter T to Change Currency or  Q to Return :
+[กด Q แล้วต้องย้อนกลับไป Display#2]

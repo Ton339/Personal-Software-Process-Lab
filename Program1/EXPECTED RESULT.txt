@@ -1,0 +1,24 @@
+Display#1 | Menu
+===== THEAW THAI STORE =====
+1. Show Hotels
+2. Exit
+============================
+Select (1-2) : 
+
+Display#2 เลือก 1. Show Hotels
+========== Hotels ========== 
+#   Name                	Price/Day   Facilities                 		Rating 
+1   Urban Stay          	550.00      	Wifi, Pool, Breakfast      	4.5 
+2   Serenity Retreat    	480.00      	Wifi, Breakfast, Garden   	4.2 
+3   Ocean Paradise      	720.00      	Wifi, Pool, Sea View       	4.7 
+4   Seaside Getaway     	390.00                 	Wifi, Breakfast, Parking   	4.3 
+5   Coastal Breeze      	610.00      	Wifi, Pool, Gym            		4.4 
+...
+50 Panorama Hotel   	430.00      	Wifi, Pool, Sea View       	4.4 
+============================
+[กลับไป Display#1]
+
+Display#3 เลือก 2. Exit
+===== THEAW THAI STORE =====
+BON VOTAGE!
+=============================                               

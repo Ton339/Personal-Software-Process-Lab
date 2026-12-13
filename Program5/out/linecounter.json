@@ -1,0 +1,2032 @@
+{
+    "extension": "linecounter",
+    "version": "0.2.7",
+    "workspace": "e:\\work\\school\\psp\\Program4.1",
+    "linecount": [
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-21 15:19:25",
+            "filesum": 39,
+            "codesum": 856,
+            "commentsum": 80,
+            "blanksum": 146,
+            "statistics": {
+                ".java": {
+                    "code": 566,
+                    "comment": 60,
+                    "blank": 115
+                },
+                ".md": {
+                    "code": 8,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".txt": {
+                    "code": 282,
+                    "comment": 20,
+                    "blank": 28
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\companyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\manageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\homePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\hotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\manageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\indexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\loginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\manageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\manageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\exitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 53,
+                    "comment": 0,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 5,
+                    "code": 35,
+                    "comment": 17,
+                    "filename": "src\\company\\companyPage.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 32,
+                    "comment": 0,
+                    "filename": "src\\company\\manageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 9,
+                    "code": 48,
+                    "comment": 6,
+                    "filename": "src\\home\\homePage.java"
+                },
+                {
+                    "blank": 15,
+                    "code": 53,
+                    "comment": 0,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 41,
+                    "comment": 1,
+                    "filename": "src\\hotel\\hotelPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 50,
+                    "comment": 17,
+                    "filename": "src\\hotel\\manageHotel.java"
+                },
+                {
+                    "blank": 7,
+                    "code": 28,
+                    "comment": 5,
+                    "filename": "src\\index\\indexPage.java"
+                },
+                {
+                    "blank": 7,
+                    "code": 33,
+                    "comment": 7,
+                    "filename": "src\\login\\loginPage.java"
+                },
+                {
+                    "blank": 7,
+                    "code": 24,
+                    "comment": 0,
+                    "filename": "src\\login\\manageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 41,
+                    "comment": 5,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 9,
+                    "comment": 0,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 5,
+                    "code": 40,
+                    "comment": 0,
+                    "filename": "src\\user\\manageUser.java"
+                },
+                {
+                    "blank": 19,
+                    "code": 70,
+                    "comment": 0,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 1,
+                    "code": 9,
+                    "comment": 2,
+                    "filename": "src\\util\\exitProgram.java"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-21 23:59:36",
+            "filesum": 42,
+            "codesum": 942,
+            "commentsum": 247,
+            "blanksum": 178,
+            "statistics": {
+                ".code-snippets": {
+                    "code": 16,
+                    "comment": 0,
+                    "blank": 1
+                },
+                ".ps1": {
+                    "code": 36,
+                    "comment": 0,
+                    "blank": 5
+                },
+                ".md": {
+                    "code": 27,
+                    "comment": 0,
+                    "blank": 10
+                },
+                ".java": {
+                    "code": 581,
+                    "comment": 227,
+                    "blank": 134
+                },
+                ".txt": {
+                    "code": 282,
+                    "comment": 20,
+                    "blank": 28
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 36,
+                    "comment": 29,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 7,
+                    "code": 33,
+                    "comment": 10,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 10,
+                    "code": 49,
+                    "comment": 20,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 51,
+                    "comment": 28,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 29,
+                    "comment": 16,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 34,
+                    "comment": 19,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 42,
+                    "comment": 16,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                },
+                {
+                    "blank": 1,
+                    "code": 16,
+                    "comment": 0,
+                    "filename": "tools\\HEADER_SNIPPET.code-snippets"
+                },
+                {
+                    "blank": 5,
+                    "code": 36,
+                    "comment": 0,
+                    "filename": "tools\\prepend_header.ps1"
+                },
+                {
+                    "blank": 7,
+                    "code": 19,
+                    "comment": 0,
+                    "filename": "tools\\README_HEADER.md"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-21 23:59:54",
+            "filesum": 39,
+            "codesum": 871,
+            "commentsum": 247,
+            "blanksum": 165,
+            "statistics": {
+                ".java": {
+                    "code": 581,
+                    "comment": 227,
+                    "blank": 134
+                },
+                ".md": {
+                    "code": 8,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".txt": {
+                    "code": 282,
+                    "comment": 20,
+                    "blank": 28
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 36,
+                    "comment": 29,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 7,
+                    "code": 33,
+                    "comment": 10,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 10,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 10,
+                    "code": 49,
+                    "comment": 20,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 51,
+                    "comment": 28,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 29,
+                    "comment": 16,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 34,
+                    "comment": 19,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 42,
+                    "comment": 16,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-24 10:56:06",
+            "filesum": 41,
+            "codesum": 1025,
+            "commentsum": 258,
+            "blanksum": 178,
+            "statistics": {
+                ".java": {
+                    "code": 731,
+                    "comment": 238,
+                    "blank": 147
+                },
+                ".txt": {
+                    "code": 286,
+                    "comment": 20,
+                    "blank": 28
+                },
+                ".md": {
+                    "code": 8,
+                    "comment": 0,
+                    "blank": 3
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyRegistrationPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 36,
+                    "comment": 11,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 34,
+                    "comment": 1,
+                    "filename": "src\\company\\CompanyRegistrationPage.java"
+                },
+                {
+                    "blank": 15,
+                    "code": 80,
+                    "comment": 20,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 11,
+                    "code": 68,
+                    "comment": 43,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 12,
+                    "code": 96,
+                    "comment": 22,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 32,
+                    "comment": 18,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 32,
+                    "comment": 21,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 45,
+                    "comment": 13,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 11,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-24 10:57:00",
+            "filesum": 41,
+            "codesum": 980,
+            "commentsum": 302,
+            "blanksum": 178,
+            "statistics": {
+                ".md": {
+                    "code": 8,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".txt": {
+                    "code": 286,
+                    "comment": 20,
+                    "blank": 28
+                },
+                ".java": {
+                    "code": 686,
+                    "comment": 282,
+                    "blank": 147
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyRegistrationPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 36,
+                    "comment": 11,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 34,
+                    "comment": 1,
+                    "filename": "src\\company\\CompanyRegistrationPage.java"
+                },
+                {
+                    "blank": 15,
+                    "code": 80,
+                    "comment": 20,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 11,
+                    "code": 68,
+                    "comment": 43,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 12,
+                    "code": 51,
+                    "comment": 66,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 32,
+                    "comment": 18,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 32,
+                    "comment": 21,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 45,
+                    "comment": 13,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 11,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-24 11:15:56",
+            "filesum": 41,
+            "codesum": 980,
+            "commentsum": 302,
+            "blanksum": 178,
+            "statistics": {
+                ".md": {
+                    "code": 8,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".java": {
+                    "code": 686,
+                    "comment": 282,
+                    "blank": 147
+                },
+                ".txt": {
+                    "code": 286,
+                    "comment": 20,
+                    "blank": 28
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyRegistrationPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 36,
+                    "comment": 11,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 34,
+                    "comment": 1,
+                    "filename": "src\\company\\CompanyRegistrationPage.java"
+                },
+                {
+                    "blank": 15,
+                    "code": 80,
+                    "comment": 20,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 11,
+                    "code": 68,
+                    "comment": 43,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 12,
+                    "code": 51,
+                    "comment": 66,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 32,
+                    "comment": 18,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 32,
+                    "comment": 21,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 45,
+                    "comment": 13,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 11,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                }
+            ]
+        },
+        {
+            "version": "0.2.7",
+            "counttime": "2025-09-26 20:14:05",
+            "filesum": 43,
+            "codesum": 986,
+            "commentsum": 316,
+            "blanksum": 182,
+            "statistics": {
+                ".md": {
+                    "code": 5,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".txt": {
+                    "code": 288,
+                    "comment": 20,
+                    "blank": 28
+                },
+                ".java": {
+                    "code": 693,
+                    "comment": 296,
+                    "blank": 151
+                }
+            },
+            "filelist": [
+                {
+                    "filename": "bin\\company\\Companies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\CompanyRegistrationPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\company\\ManageCompanies.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 13,
+                    "comment": 0,
+                    "filename": "bin\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "bin\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "bin\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "bin\\Data\\USER.txt"
+                },
+                {
+                    "filename": "bin\\home\\HomePage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\Hotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\HotelPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\hotel\\ManageHotel.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\index\\IndexPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\LoginPage.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\login\\ManageLogin.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\Main.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\page\\Page.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\ManageUser.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\user\\User.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\ExitProgram.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "filename": "bin\\util\\FilePath.class",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 3,
+                    "code": 5,
+                    "comment": 0,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 14,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\company\\Companies.java"
+                },
+                {
+                    "blank": 4,
+                    "code": 36,
+                    "comment": 11,
+                    "filename": "src\\company\\CompanyPage.java"
+                },
+                {
+                    "blank": 5,
+                    "code": 33,
+                    "comment": 13,
+                    "filename": "src\\company\\CompanyRegistrationPage.java"
+                },
+                {
+                    "blank": 16,
+                    "code": 83,
+                    "comment": 20,
+                    "filename": "src\\company\\ManageCompanies.java"
+                },
+                {
+                    "blank": 0,
+                    "code": 13,
+                    "comment": 0,
+                    "filename": "src\\Data\\COMPANY.txt"
+                },
+                {
+                    "blank": 14,
+                    "code": 70,
+                    "comment": 10,
+                    "filename": "src\\Data\\EXPECTED RESULT.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 50,
+                    "comment": 0,
+                    "filename": "src\\Data\\HOTEL.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": "src\\Data\\USER.txt"
+                },
+                {
+                    "blank": 11,
+                    "code": 68,
+                    "comment": 43,
+                    "filename": "src\\home\\HomePage.java"
+                },
+                {
+                    "blank": 17,
+                    "code": 54,
+                    "comment": 11,
+                    "filename": "src\\hotel\\Hotel.java"
+                },
+                {
+                    "blank": 10,
+                    "code": 42,
+                    "comment": 13,
+                    "filename": "src\\hotel\\HotelPage.java"
+                },
+                {
+                    "blank": 12,
+                    "code": 50,
+                    "comment": 68,
+                    "filename": "src\\hotel\\ManageHotel.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 32,
+                    "comment": 18,
+                    "filename": "src\\index\\IndexPage.java"
+                },
+                {
+                    "blank": 8,
+                    "code": 32,
+                    "comment": 21,
+                    "filename": "src\\login\\LoginPage.java"
+                },
+                {
+                    "blank": 9,
+                    "code": 25,
+                    "comment": 11,
+                    "filename": "src\\login\\ManageLogin.java"
+                },
+                {
+                    "blank": 3,
+                    "code": 45,
+                    "comment": 13,
+                    "filename": "src\\Main.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 11,
+                    "comment": 10,
+                    "filename": "src\\page\\Page.java"
+                },
+                {
+                    "blank": 6,
+                    "code": 41,
+                    "comment": 10,
+                    "filename": "src\\user\\ManageUser.java"
+                },
+                {
+                    "blank": 21,
+                    "code": 71,
+                    "comment": 12,
+                    "filename": "src\\user\\User.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 10,
+                    "comment": 11,
+                    "filename": "src\\util\\ExitProgram.java"
+                },
+                {
+                    "blank": 2,
+                    "code": 6,
+                    "comment": 0,
+                    "filename": "src\\util\\FilePath.java"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+===============================================================================
+EXTENSION NAME : linecounter
+EXTENSION VERSION : 0.2.7
+-------------------------------------------------------------------------------
+count time : 2025-10-29 09:28:46
+count workspace : e:\work\school\psp\Program8
+total files : 53
+total code lines : 1344
+total comment lines : 656
+total blank lines : 305
+
+    statistics
+   |      extension|     total code|  total comment|    total blank|percent|
+   -------------------------------------------------------------------------
+   |          .java|           1048|            635|            269|     78|[[]]
+   |            .md|             10|              1|              8|   0.74|
+   |           .txt|            286|             20|             28|     21|
+   -------------------------------------------------------------------------
+bin\booking\Booking.class, it is a binary file.
+bin\booking\BookingPage.class, it is a binary file.
+bin\booking\ManageBooking.class, it is a binary file.
+bin\company\Companies.class, it is a binary file.
+bin\company\CompanyEditPage.class, it is a binary file.
+bin\company\CompanyPage.class, it is a binary file.
+bin\company\CompanyRegistrationPage.class, it is a binary file.
+bin\company\ManageCompanies.class, it is a binary file.
+bin\Data\BOOKING.txt, code is 2, comment is 0, blank is 0.
+bin\Data\COMPANY.txt, code is 10, comment is 0, blank is 0.
+bin\Data\EXPECTED RESULT.txt, code is 70, comment is 10, blank is 14.
+bin\Data\HOTEL.txt, code is 50, comment is 0, blank is 0.
+bin\Data\USER.txt, code is 11, comment is 0, blank is 0.
+bin\home\HomePage.class, it is a binary file.
+bin\hotel\Hotel.class, it is a binary file.
+bin\hotel\HotelPage.class, it is a binary file.
+bin\hotel\ManageHotel.class, it is a binary file.
+bin\index\IndexPage.class, it is a binary file.
+bin\login\LoginPage.class, it is a binary file.
+bin\login\ManageLogin.class, it is a binary file.
+bin\Main.class, it is a binary file.
+bin\page\Page.class, it is a binary file.
+bin\user\ManageUser.class, it is a binary file.
+bin\user\User.class, it is a binary file.
+bin\util\ExitProgram.class, it is a binary file.
+bin\util\FilePath.class, it is a binary file.
+README.md, code is 10, comment is 1, blank is 8.
+src\booking\Booking.java, code is 29, comment is 13, blank is 10.
+src\booking\BookingPage.java, code is 85, comment is 40, blank is 15.
+src\booking\ManageBooking.java, code is 87, comment is 53, blank is 23.
+src\company\Companies.java, code is 54, comment is 11, blank is 14.
+src\company\CompanyEditPage.java, code is 33, comment is 30, blank is 14.
+src\company\CompanyPage.java, code is 35, comment is 37, blank is 12.
+src\company\CompanyRegistrationPage.java, code is 33, comment is 32, blank is 16.
+src\company\ManageCompanies.java, code is 143, comment is 53, blank is 32.
+src\Data\BOOKING.txt, code is 2, comment is 0, blank is 0.
+src\Data\COMPANY.txt, code is 10, comment is 0, blank is 0.
+src\Data\EXPECTED RESULT.txt, code is 70, comment is 10, blank is 14.
+src\Data\HOTEL.txt, code is 50, comment is 0, blank is 0.
+src\Data\USER.txt, code is 11, comment is 0, blank is 0.
+src\home\HomePage.java, code is 71, comment is 42, blank is 11.
+src\hotel\Hotel.java, code is 54, comment is 11, blank is 17.
+src\hotel\HotelPage.java, code is 47, comment is 35, blank is 11.
+src\hotel\ManageHotel.java, code is 86, comment is 42, blank is 15.
+src\index\IndexPage.java, code is 35, comment is 20, blank is 10.
+src\login\LoginPage.java, code is 32, comment is 41, blank is 11.
+src\login\ManageLogin.java, code is 25, comment is 28, blank is 13.
+src\Main.java, code is 57, comment is 52, blank is 11.
+src\page\Page.java, code is 13, comment is 10, blank is 2.
+src\user\ManageUser.java, code is 41, comment is 49, blank is 9.
+src\user\User.java, code is 71, comment is 12, blank is 19.
+src\util\ExitProgram.java, code is 10, comment is 11, blank is 2.
+src\util\FilePath.java, code is 7, comment is 13, blank is 2.
+===============================================================================

@@ -1,0 +1,84 @@
+Display#1 แสดงหน้า Menu
+===== THEAW THAI STORE =====
+1.Login
+2.Exit
+============================
+
+Display#2 แสดงหน้ากรอกข้อมูล Login
+===== THEAW THAI STORE =====
+Email : [กรอก Email]
+Password : [กรอก Password] //ใช่เเค่ 6 ตัว ในไฟล์มี10
+Enter last 4 digits of your ID card : [กรอกเลข 4 ตัวสุดท้ายของบัตรประชาชน] //ไฟล์มี13ตัวใช้ 4ตัวสุดท้าย index 9-12
+============================
+
+Display#3 แสดงข้อมูล User
+===== THEAW THAI STORE =====
+Hello, C. Suthamvijit //ตัวเเรกของชื่อ . นามสกุล
+Email : ch****@gm**** //อีเมล2ตัวเเรก เเละ**** จน@gm เเละ****
+Phone : 092-154-3254 ใส่ป็น -
+You have 5 Vouncher remaining //ดึงจาก เเถวสุดท้าย
+============================
+1. Show Company
+2. Logout
+============================
+
+Display#4.1 กรอก Email, Password หรือ เลข 4 ตัวผิด
+===== THEAW THAI STORE =====
+Email : chokchak11@gmail.com
+Password : 092311
+Enter last 4 digits of your ID card : 1234
+============================
+Error : Invalid Email, Password, or Last 4 Digit. (1) //จำนวนครั้งที่ผิด
+
+Display#4.2 กรอก Email, Password หรือ เลข 4 ตัวผิด เกิน 3 ครั้ง
+===== THEAW THAI STORE =====
+Email : chokchak11@gmail.com
+Password : 092311
+Enter last 4 digits of your ID card : 2222
+============================
+Error : Invalid Email, Password, or Last 4 Digit. (3) //จำนวนครั้งที่ผิด
+Attempt exceed, Please try again later. //ครบ3ขึ้นงี้ เเล้วออกโปรเเกรม
+
+คำอธิบายเพิ่มเติม
+1. ข้อมูลภายในไฟล์ USER.txt ประกอบไปด้วย
+	1. ID = รหัสบัญชี
+	2. Firstname = ชื่อ
+	3. Lastname = นามสกุล
+	4. Email = อีเมล
+	5. Password = รหัสผ่าน
+	6. IDCard = เลขบัตรประชาชน
+	7. Phone = เบอร์ติดต่อ
+	8. Vouncher = จำนวนสิทธิ์
+2. ข้อมูลภายใน Password
+	INDEX 0	= รหัสตัวที่ 1
+	INDEX 1	= รหัสตัวที่ 2
+	INDEX 2	= รหัสตัวที่ 3
+	INDEX 3	= รหัสตัวที่ 4
+	INDEX 4	= รหัสตัวที่ 5
+	INDEX 5	= รหัสตัวที่ 6
+
+คะแนนรวม 90 คะแนน
+1. แสดง Display#1 						(5 คะแนน)
+
+2. แสดง Display#2						(5 คะแนน)
+
+3. Display#3.1 เซ็นเซอร์ ข้อมูลนามสกุล				(รวม 15 คะแนน)
+3.1 Hello, Chokchai Suthamvijit					(5 คะแนน)
+3.2 Hello, C. Suthamvijit					(+10 คะแนน)
+
+4. Display#3.1 เซ็นเซอร์ ข้อมูลอีเมล				(รวม 15 คะแนน)
+4.1 Email: chokchak11@gmail.com				(5 คะแนน)
+4.2 Email: ch****@gmail.com หรือ Email: chokchak11@gm****		(+5 คะแนน)
+4.3 Email: ch****@gm****					(+5 คะแนน) //เเบ่ง ด้วย@ เเล้ว
+
+5. Display#3.1 ข้อมูลเบอร์โทร					(รวม 10 คะแนน)
+5.1 Phone: 0921543254					(5 คะแนน)
+5.2 Phone: 092-154-3254					(+5 คะแนน) //0,2-3,5-9
+
+6. Display#3.1 แสดงจำนวนสิทธิ์ที่มี				(5 คะแนน)
+
+7. Display#3.1 งานจากสัปดาห์ก่อนทำงานได้ปกติ			(5 คะแนน)
+
+9. Display#4.1 ตรวสสอบอีเมล,รหัสผ่านหรือรหัส 4 หลักผิดได้		(15 คะแนน)
+
+10. Display#4.2 วนกรอกอีเมล,รหัสผ่านหรือรหัส 4 หลักผิดได้ 3 ครั้ง	(15 คะแนน)

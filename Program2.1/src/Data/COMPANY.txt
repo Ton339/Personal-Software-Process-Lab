@@ -1,0 +1,10 @@
+0	Siam Adventure Co., Ltd.	123 Ramintha 4 St, Bangkok	023-112-1234	www.siamadventure.com	info@siamadventure.com
+1	Golden Horizon Travel	45 Nimman Rd, Chiang Mai	053-221-3344	www.goldenhorizon.com	contact@goldenhorizon.com
+2	Paradise Journey Co., Ltd.	88 Beachfront Rd, Phuket	076-555-6677	www.paradisejourney.com	info@paradisejourney.com
+3	Island Explorer Travel	12 Ao Nang St, Krabi	075-876-5432	www.islandexplorer.com	hello@islandexplorer.com
+4	Heritage Trails Co., Ltd.	77 Ancient City Rd, Ayutthaya	035-456-7890	www.heritagetrails.com	info@heritagetrails.com
+5	Breeze Holidays	101 Beach Rd, Pattaya	038-222-9988	www.breezeholidays.com	booking@breezeholidays.com
+6	Nature Quest Travel	56 River Kwai Rd, Kanchanaburi	034-123-4567	www.naturequest.com	contact@naturequest.com
+7	Sky Adventures Co., Ltd.	33 Samui Beach Rd, Surat Thani	077-432-5678	www.skyadventures.com	info@skyadventures.com
+8	Getaway Journeys	89 Hua Hin Beach Rd, Prachuap Khiri Khan	032-789-1234	www.getawayjourneys.com	hello@getawayjourneys.com
+9	Eco Discovery Tours	21 Khao Yai Rd, Nakhon Ratchasima	044-567-1122	www.ecodiscovery.com	info@ecodiscovery.com
